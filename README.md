@@ -6,7 +6,7 @@ Building intelligent systems, scalable applications, and new experiences.
 ---
 
 ## About Me  
-- Graduated with BTech in Computer Science and Engineering from SRM IST.  
+- Graduated with BTech in Computer Science and Engineering from SRM IST with 8.98 CGPA.  
 - Aspiring **Software Engineer** passionate about clean code, problem-solving, and impactful solutions  
 - Specializing in **Artificial Intelligence**, **Data Analysis**, **Backend Development** and **Software Engineering**  
 - NPTEL-certified in *Cloud Computing & Distributed Systems*, AWS Academy *Cloud Foundations and Architecting*, *Cisco Networking Academy certification in Cyber Security*  
@@ -41,8 +41,8 @@ Building intelligent systems, scalable applications, and new experiences.
 ## 📫 Connect With Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arrush%20Tandon-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/arrush-tandon/)  
 [![Email](https://img.shields.io/badge/Email-arrush6674%40gmail.com-red?style=flat-square&logo=gmail)](mailto:arrush6674@gmail.com) 
-[Portfolio](https://arrush-tandon.vercel.app/)
+[![Portfolio](https://shields.io)](https://arrush-tandon.vercel.app/)
 
 ---
 
-⭐ *"I believe in building software that is intelligent, scalable, secure and impactful."*
+*"I believe in building software that is intelligent, scalable, secure and impactful."*
