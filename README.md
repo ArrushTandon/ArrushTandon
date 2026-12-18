@@ -15,11 +15,11 @@ Building intelligent systems, scalable applications, and new experiences.
 ---
 
 ## Tech Stack  
-**Languages:** Python, Java, C++, SQL, HTML, JavaScript, Bash (Currently Learning) \n
-**Frameworks & APIs:** FastAPI, Spring Boot, TensorFlow/Keras, scikit-learn, Playwright, Rest APIs \n
-**Tools & Platforms:** Git, GitHub, PyCharm, VS Code, Postman, Google Cloud Platform \n
-**Databases:** PostgreSQL, MySQL, AlloyDB, SQLite \n
-**AI/ML:** Generative AI, LLMs, Agentic AI \n
+**Languages:** Python, Java, C++, SQL, HTML, JavaScript, Bash (Currently Learning)   
+**Frameworks & APIs:** FastAPI, Spring Boot, TensorFlow/Keras, scikit-learn, Playwright, Rest APIs   
+**Tools & Platforms:** Git, GitHub, PyCharm, VS Code, Postman, Google Cloud Platform   
+**Databases:** PostgreSQL, MySQL, AlloyDB, SQLite   
+**AI/ML:** Generative AI, LLMs, Agentic AI   
 
 ---
 
