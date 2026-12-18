@@ -40,8 +40,8 @@ Building intelligent systems, scalable applications, and new experiences.
 
 ## 📫 Connect With Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arrush%20Tandon-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/arrush-tandon/)  
-[![Email](https://img.shields.io/badge/Email-arrush6674%40gmail.com-red?style=flat-square&logo=gmail)](mailto:arrush6674@gmail.com) 
-[![Portfolio](https://shields.io)](https://arrush-tandon.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-arrush6674%40gmail.com-red?style=flat-square&logo=gmail)](mailto:arrush6674@gmail.com)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-Arrush%20Tandon-white?style=flat-square&logo=portfolio)](https://arrush-tandon.vercel.app/)  
 
 ---
 
