@@ -1,6 +1,6 @@
 ## Hi, I'm Arrush Tandon 👋  
 
-**Software Engineer | Cyber Security Enthusiast | AI & Backend Developer **  
+**Software Engineer | Cyber Security Enthusiast | AI & Backend Developer**  
 Building intelligent systems, scalable applications, and new experiences.
 
 ---
